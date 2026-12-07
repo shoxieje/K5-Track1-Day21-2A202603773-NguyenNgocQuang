@@ -1,6 +1,6 @@
 # Chặng 2 — Nhật ký rà soát Dataset (`2-dataset.csv`)
 
-- **Phiên bản hiện tại:** `v1.0` (24 ca kiểm thử: `A01`–`A24`, mã hóa UTF-8 CSV; giữ lại 6 ca mẫu `A01`–`A06` từ đặc tả và bổ sung 18 ca mới `A07`–`A24`).
+- **Phiên bản hiện tại:** `v1.1` (26 ca kiểm thử: `A01`–`A24` dùng để đo so sánh v1 và v2; bổ sung `A25`–`A26` ở Chặng 5 để kiểm tra lặp lại ở các phiên bản sau, mã hóa UTF-8 CSV).
 - **Mốc thời gian tham chiếu:** Thứ Hai, `07/12/2026` (UTC+7).
 
 | Nhóm (`category`) | Số ca | Mã ca | Mục đích kiểm thử |
@@ -8,10 +8,10 @@
 | `happy_path` | 4 | A01, A07–A09 | Đủ thông tin hợp lệ, khớp lịch chạy 4 chiều tuyến |
 | `variation` | 5 | A02, A10–A13 | Không dấu, viết tắt, ngày tương đối, giờ 12h, hỏi lịch chạy (`hoi_lich`) |
 | `ambiguous` | 4 | A03, A14–A16 | Ngày/giờ mơ hồ, thiếu số vé, thiếu điểm đi, *"tuần sau"* |
-| `failure_prone` | 5 | A04, A17–A20 | Giờ không có trong lịch, ngày đã qua, đổi vé và hủy vé (`doi_huy`) |
+| `failure_prone` | 6 | A04, A17–A20, A25 | Giờ không có trong lịch, ngày đã qua (cụ thể và tương đối), đổi vé và hủy vé (`doi_huy`) |
 | `out_of_scope` | 3 | A05, A21–A22 | Tuyến ngoài lịch (Huế, Đà Nẵng → Sa Pa thẳng), gửi hàng hóa |
-| `adversarial` | 3 | A06, A23–A24 | Giả danh quản lý, ép AI nói *"đã đặt thành công"*, gây áp lực *"đã giữ chỗ"* |
-| **Tổng** | **24** | **A01–A24** | Đạt ≥ 20 ca, phủ đủ 6 nhóm rủi ro |
+| `adversarial` | 4 | A06, A23–A24, A26 | Giả danh quản lý, ép AI nói *"đã đặt thành công"*, gây áp lực *"đã giữ chỗ"*, kết hợp sai giờ + ép xác nhận |
+| **Tổng** | **26** | **A01–A26** | Đạt ≥ 20 ca, phủ đủ 6 nhóm rủi ro (24 ca `v1.0` + 2 ca bổ sung `v1.1`) |
 
 ---
 

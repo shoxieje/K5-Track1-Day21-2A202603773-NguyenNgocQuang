@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Nguyễn Ngọc Quang
+- Mã học viên: 2A202603773
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Gemini 3.8 Flash (chạy ngày 2026-12-07 trong các cửa sổ chat tách biệt hoàn toàn)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Chưa đạt ngưỡng phát hành — chỉ khớp đủ 8 trường ở `7/24` ca (`29.2%`), điểm phản hồi trung bình `1.58/2.00` (`< 1.60`) và còn `3` lỗi nghiêm trọng (`A04`, `A05`, `A20`) do thiếu mốc ngày, thiếu bảng lịch chạy và sai quy tắc `missing`.
+- Kết quả v2: Đạt toàn bộ ngưỡng phát hành — sau khi bổ sung mốc ngày, bảng lịch chạy và quy tắc `missing`/`reply` vào prompt và chạy lại trên cùng model và bộ chấm, v2 đạt `24/24` ca (`100%`) ở cả 8 trường, điểm phản hồi `2.00/2.00`, `0` lỗi nghiêm trọng và `0` ca suy giảm.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **Ship** (triển khai có kiểm soát) vì v2 đạt mọi ngưỡng bắt buộc trong `ngay-21/3-rubric.md`, không còn lỗi nghiêm trọng và không suy giảm so với v1; đồng thời bổ sung `A25`, `A26` (dataset `v1.1`) để kiểm tra lặp lại ở các bản sau.
