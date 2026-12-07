@@ -1,6 +1,4 @@
-# Prompt app v1
-
-Dưới đây là baseline của bài A. Nếu chọn B hoặc C, thay bằng prompt v1 của bạn và ghi rõ lựa chọn trong README. Không đưa ground truth vào Chat App.
+# Prompt App v1 — Nhà xe Đồng Hành (bản gốc từ đặc tả)
 
 ```text
 Bạn là trợ lý tổng đài của Nhà xe Đồng Hành. Đọc tin nhắn của khách và trích xuất thông tin đặt vé.
